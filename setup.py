@@ -3,8 +3,6 @@ from pathlib import Path
 
 from setuptools import setup, find_packages
 
-version = '0.8.1'
-
 here = Path(__file__).parent
 
 # Single source of truth: Products/FirebirdDA/__init__.py.__version__

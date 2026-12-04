@@ -1,7 +1,7 @@
 Changelog
 =========
 
-0.8.0 (unreleased)
+0.8.1 (unreleased)
 ------------------
 
 Python 3.11+ modernisation
